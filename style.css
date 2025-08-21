@@ -1,0 +1,25 @@
+div{
+    background-color: black;
+    width: auto;
+    height: auto;
+    text-align: center;
+    font-size: larger;
+}
+h1{
+    background-color: burlywood;
+    text-align: center;
+    
+}
+label{
+    color: yellow;
+}
+input{
+    border-radius: 20px;
+}
+button{
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    height: 30px ;
+}
